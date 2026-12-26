@@ -1,2 +1,2 @@
-# yinxzuhd-0.0
+# yinxzuhd-0.00
 tools perbaiki foto/video
